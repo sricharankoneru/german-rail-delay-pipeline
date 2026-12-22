@@ -2,6 +2,8 @@
 
 An automated AWS data pipeline that collects live delay data for Deutsche Bahn trains at the 16 German state-capital main stations every 10 minutes, stores it in a partitioned S3 data lake, and analyses punctuality in Tableau.
 
+**▶ Interactive dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/sricharan.koneru2965/viz/German_Rail_Punctuality/GermanRailPunctuality) (data snapshot as of 10 Dec 2026)
+
 ![Dashboard: where are trains late?](docs/dashboard_where.png)
 
 ## Highlights
@@ -55,6 +57,7 @@ An automated AWS data pipeline that collects live delay data for Deutsche Bahn t
 | `athena_ddl_raw.sql`, `athena_ddl_curated.sql` | Athena table definitions |
 | `diagnostics/` | Read-only local scripts used to check data quality |
 | `docs/` | Architecture diagram and dashboard screenshots |
+| `prototypes/` | Early local experiments (feed exploration before the Lambda was built) |
 
 ## Data notes
 
