@@ -57,6 +57,7 @@ An automated AWS data pipeline that collects live delay data for Deutsche Bahn t
 | `athena_ddl_raw.sql`, `athena_ddl_curated.sql` | Athena table definitions |
 | `diagnostics/` | Read-only local scripts used to check data quality |
 | `docs/` | Architecture diagram and dashboard screenshots |
+| `prototypes/` | Early local experiments (feed exploration before the Lambda was built) |
 
 ## Data notes
 
