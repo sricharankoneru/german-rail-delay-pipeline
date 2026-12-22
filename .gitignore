@@ -10,3 +10,4 @@ latest/
 gtfs_data/
 *.zip
 gtfs_data_old/
+*.pb
