@@ -2,6 +2,8 @@
 
 An automated AWS data pipeline that collects live delay data for Deutsche Bahn trains at the 16 German state-capital main stations every 10 minutes, stores it in a partitioned S3 data lake, and analyses punctuality in Tableau.
 
+**▶ Interactive dashboard:** [View on Tableau Public](https://public.tableau.com/app/profile/sricharan.koneru2965/viz/German_Rail_Punctuality/GermanRailPunctuality) (data snapshot as of 10 Dec 2026)
+
 ![Dashboard: where are trains late?](docs/dashboard_where.png)
 
 ## Highlights
